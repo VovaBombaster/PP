@@ -1,0 +1,14 @@
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\bin\Debug\net8.0\lw7-2.exe
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\bin\Debug\net8.0\lw7-2.deps.json
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\bin\Debug\net8.0\lw7-2.runtimeconfig.json
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\bin\Debug\net8.0\lw7-2.dll
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\bin\Debug\net8.0\lw7-2.pdb
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\lw7-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\lw7-2.AssemblyInfoInputs.cache
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\lw7-2.AssemblyInfo.cs
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\lw7-2.csproj.CoreCompileInputs.cache
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\lw7-2.dll
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\refint\lw7-2.dll
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\lw7-2.pdb
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\lw7-2.genruntimeconfig.cache
+C:\Users\fedya-PC\Desktop\PP\lw7\lw7-2\lw7-2\obj\Debug\net8.0\ref\lw7-2.dll
